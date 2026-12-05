@@ -35,7 +35,7 @@ Total: **121,323** lines of code across **429** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,475 · **Forks**: 236 · **Open issues**: 183 · **Contributors**: 36
+- **Stars**: 2,476 · **Forks**: 236 · **Open issues**: 183 · **Contributors**: 36
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **121,323** lines of code across **429** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 4 | 0 | 2 | 5 | 44 |
-| 90d | 2026-09-05 | 0 | 5 | 0 | 3 | 6 | 48 |
-| last180d | 2026-06-07 | 0 | 36 | 0 | 26 | 6 | 145 |
-| 360d | 2025-12-09 | 17 | 225 | 3 | 152 | 31 | 1285 |
-| last720d | 2024-12-14 | 17 | 225 | 3 | 152 | 31 | 1652 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 4 | 0 | 2 | 5 | 44 |
+| 90d | 2026-09-06 | 0 | 5 | 0 | 3 | 6 | 48 |
+| last180d | 2026-06-08 | 0 | 36 | 0 | 26 | 6 | 145 |
+| 360d | 2025-12-10 | 17 | 225 | 3 | 152 | 31 | 1285 |
+| last720d | 2024-12-15 | 17 | 225 | 3 | 152 | 31 | 1652 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for ralph-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:59:20Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:03:07Z._
