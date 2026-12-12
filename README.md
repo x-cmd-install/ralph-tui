@@ -45,12 +45,12 @@ Total: **121,323** lines of code across **429** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 4 | 1 | 2 | 5 | 44 |
-| 90d | 2026-09-12 | 0 | 5 | 1 | 3 | 6 | 48 |
-| last180d | 2026-06-14 | 0 | 36 | 1 | 26 | 6 | 145 |
-| 360d | 2025-12-16 | 17 | 225 | 4 | 152 | 31 | 1285 |
-| last720d | 2024-12-21 | 17 | 225 | 4 | 152 | 31 | 1652 |
+| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 4 | 1 | 2 | 5 | 44 |
+| 90d | 2026-09-13 | 0 | 5 | 1 | 3 | 6 | 48 |
+| last180d | 2026-06-15 | 0 | 36 | 1 | 26 | 6 | 145 |
+| 360d | 2025-12-17 | 17 | 225 | 4 | 152 | 31 | 1285 |
+| last720d | 2024-12-22 | 17 | 225 | 4 | 152 | 31 | 1652 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for ralph-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:22:59Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:55:57Z._
