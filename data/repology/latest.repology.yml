@@ -1,4 +1,4 @@
-- repo: aur
+- repo: vaur
   srcname: ralph-tui
   binname: ralph-tui
   visiblename: ralph-tui
@@ -10,7 +10,7 @@
     - anjanaya@aur
   licenses:
     - MIT
-- repo: vaur
+- repo: aur
   srcname: ralph-tui
   binname: ralph-tui
   visiblename: ralph-tui
